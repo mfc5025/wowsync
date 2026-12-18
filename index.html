@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>와우싱크 WoWSync - 와우 애드온 동기화·옮기기 | WoW AddOn Sync & Transfer</title>
+
+  <!-- 검색 노출용 정보 (페이지 화면에는 표시되지 않음) -->
+  <meta name="description" content="와우싱크(WoWSync)는 와우(월드 오브 워크래프트) 애드온 관리 도구로, 애드온과 와우 개인설정(WTF, 폰트)을 구글 드라이브에 백업하고 다른 PC에서 복원하는 와우 애드온 백업·복원·동기화를 지원합니다. WoWSync is a WoW (World of Warcraft) addon manager that backs up, restores, syncs and transfers your addons and personal settings between PCs with Google Drive. WoWSync 是魔獸世界插件管理工具，可將插件與個人設定備份到 Google 雲端硬碟，並在其他電腦上還原與同步。">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WoWSync 와우싱크">
+  <meta property="og:title" content="와우싱크 WoWSync - 와우 애드온 동기화·옮기기 | WoW AddOn Sync & Transfer">
+  <meta property="og:description" content="와우 애드온 관리 도구. 와우 애드온과 개인설정을 구글 드라이브에 백업하고 다른 PC에서 복원합니다. WoW addon manager: back up, restore and sync WoW addons and personal settings with Google Drive. 魔獸世界插件備份、還原與同步工具。">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "WoWSync",
+    "alternateName": ["와우싱크", "와우 애드온 동기화", "와우 애드온 관리", "WoW AddOn Sync", "WoW AddOn Manager", "魔獸世界插件同步"],
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Windows",
+    "inLanguage": ["ko", "en", "zh-Hant"],
+    "description": "와우(월드 오브 워크래프트) 애드온과 개인 설정을 구글 드라이브에 백업하고 다른 PC에서 복원·동기화하는 도구. Back up, restore, sync and transfer World of Warcraft (WoW) addons and settings between PCs using Google Drive. 將魔獸世界插件與個人設定備份到 Google 雲端硬碟，並在其他電腦上還原與同步的工具。",
+    "keywords": "와우싱크, WoWSync, 와우, 와우 애드온, 와우 애드온 동기화, 와우 애드온 옮기기, 와우 애드온 관리, 와우 개인설정, 와우 애드온 백업, 와우 애드온 복원, WoW, World of Warcraft, WoW addons, WoW addon sync, WoW addon transfer, WoW addon manager, WoW personal settings, WoW addon backup, WoW addon restore, 魔獸世界, 魔獸世界插件, 魔獸世界插件同步, 魔獸世界插件轉移, 魔獸世界插件管理, 魔獸世界個人設定, 魔獸世界插件備份, 魔獸世界插件還原",
+    "offers": { "@type": "Offer", "price": "0" }
+  }
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <h1>WoWSync <span class="muted small" data-i18n="subtitle"></span></h1>
+    <div class="row">
+      <div id="accountBox" class="row"></div>
+      <div id="langSwitch" class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="ko">한국어</button>
+        <button type="button" data-lang="en">English</button>
+        <button type="button" data-lang="zh-Hant">繁體中文</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="stepHelper" class="step">
+      <div class="step-label"></div>
+      <section id="helperBox" class="card step-body"></section>
+    </div>
+    <div id="stepLogin" class="step">
+      <div class="step-label"></div>
+      <section id="loginBox" class="step-body login-box"></section>
+    </div>
+    <div id="stepProfile" class="step" hidden>
+      <div class="step-label"></div>
+      <section id="profileSection" class="card step-body"></section>
+    </div>
+    <div id="stepDetail" class="step" hidden>
+      <div class="step-label"></div>
+      <section id="detailSection" class="card step-body"></section>
+    </div>
+  </main>
+
+  <footer class="container footer-note">
+    <span class="footer-text" data-i18n="footer"></span>
+    <span id="footerLogout"></span>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/helper.js"></script>
+  <script src="js/drive.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
