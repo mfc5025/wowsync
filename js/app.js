@@ -472,9 +472,9 @@
         el("strong", {}, t("helper_off_title")),
         el("p", {}, t("helper_off_desc")),
         el("div", { class: "row" },
-          el("a", { class: "btn primary", href: "wowsync://start", onclick: () => toast(t("helper_run_toast")) }, t("helper_run")),
+          el("a", { class: "btn primary", href: CFG.HELPER_DOWNLOAD_URL }, t("helper_download")),
           el("span", { class: "or-text" }, t("helper_or")),
-          el("a", { class: "btn primary", href: CFG.HELPER_DOWNLOAD_URL }, t("helper_download"))),
+          el("a", { class: "btn primary", href: "wowsync://start", onclick: () => toast(t("helper_run_toast")) }, t("helper_run"))),
         el("p", { class: "muted small" }, t("helper_run_note")),
         el("p", { class: "muted small" }, t("helper_security_note")));
       return;
