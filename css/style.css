@@ -147,3 +147,7 @@ tr.not-on-pc .tag.missing { margin: 0; }
   padding: 8px 10px; border-radius: 6px; background: #3a2f0b; border: 1px solid #b8860b; color: #fde68a;
   font-size: 13px; line-height: 1.4; white-space: pre-line; visibility: hidden; pointer-events: none; }
 .warn-tip:hover .warn-tip-text, .warn-tip:focus .warn-tip-text { visibility: visible; }
+
+/* ===== 1.0.1: [실행] 안내 문구 강조 ===== */
+.run-note { color: #ffffff; font-size: 15px; margin: 12px 0 6px; }
+.run-note-hl { color: var(--accent); font-weight: bold; }

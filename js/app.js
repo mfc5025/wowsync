@@ -475,7 +475,7 @@
           el("a", { class: "btn primary", href: CFG.HELPER_DOWNLOAD_URL }, t("helper_download")),
           el("span", { class: "or-text" }, t("helper_or")),
           el("a", { class: "btn primary", href: "wowsync://start", onclick: () => toast(t("helper_run_toast")) }, t("helper_run"))),
-        el("p", { class: "muted small" }, t("helper_run_note")),
+        el("p", { class: "run-note" }, t("helper_run_note"), " ", el("span", { class: "run-note-hl" }, t("helper_run_note_hl"))),
         el("p", { class: "muted small" }, t("helper_security_note")));
       return;
     }
